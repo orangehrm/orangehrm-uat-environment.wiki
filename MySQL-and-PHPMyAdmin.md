@@ -1,8 +1,10 @@
-## PHPMyAdmin
+## PHPMyAdmin and MySQL database
 
 Access url : http://phpmyadmin-server_name.orangehrm.com
+
 Database Host name : db
-Password : < contact system admin >
+
+Root Password : < contact system admin >
 
 DB Export : 
   
