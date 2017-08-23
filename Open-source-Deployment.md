@@ -1,3 +1,5 @@
+Other than the deployment guidlines please follow below steps too. 
+
 1. Go to the OPENSOURCE folder.
 
 2. Download the source code.
