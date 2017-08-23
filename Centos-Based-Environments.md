@@ -12,7 +12,9 @@ html
       |-- PROD
       |-- OPENSOURCE
 |-- OpenSourceFreeHosting
+````````````````````````````````````
+## Basic Commands:
 
-
+Service httpd restart  - restart apache server
 
 
