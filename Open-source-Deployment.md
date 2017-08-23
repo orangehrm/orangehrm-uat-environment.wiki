@@ -9,5 +9,5 @@ OPENSOURCE
 |--instance-os-server_name.orangehrm.com
    |--symfony
       |--web 
-
+````````````````````````````````````````
 4. Install application in the same way.
