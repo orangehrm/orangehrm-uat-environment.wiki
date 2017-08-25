@@ -13,11 +13,11 @@ html
 
 2. Add the instance to the folder and rename to the naming convention
 
-  UAT                   - instance-uat-server_name.orangehrm.com
-  TEST                  - instance-test-server_name.orangehrm.com
-  PROD                  - instance-prod-server_name.orangehrm.com
-  OPENSOURCE            - instance-os-server_name.orangehrm.com
-  OpenSourceFreeHosting - instance-freehost-server_name.orangehrm.com
+  UAT                   - <instance>-<uat>-<server_name>.orangehrm.com
+  TEST                  - <instance>-<test>-<server_name>.orangehrm.com
+  PROD                  - <instance>-<prod>-<server_name>.orangehrm.com
+  OPENSOURCE            - <instance>-<os>-<server_name>.orangehrm.com
+  OpenSourceFreeHosting - <instance>-<freehost>-<server_name>.orangehrm.com
 
 (Instance name must be unique within a folder)
 
