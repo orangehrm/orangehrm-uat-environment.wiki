@@ -27,7 +27,9 @@ Example conf file:
 
 1. Add vhost file to sites-available folder
 2. Create symlink to sites-enabled folder
+``````````````````````````````````````````````````````````````````````````````````````````````````````
     Eg: sudo ln -s /etc/httpd/sites-available/example.com.conf /etc/httpd/sites-enabled/example.com.conf
+```````````````````````````````````````````````````````````````````````````````````````````````````````
 3. Restart apache service
     service httpd restart
 
